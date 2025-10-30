@@ -1,0 +1,16 @@
+C:\Users\Rubiko\source\repos\Biblio\Biblio\bin\Debug\Database1.mdf
+C:\Users\Rubiko\source\repos\Biblio\Biblio\bin\Debug\Database1_log.ldf
+C:\Users\Rubiko\source\repos\Biblio\Biblio\bin\Debug\Biblio.exe.config
+C:\Users\Rubiko\source\repos\Biblio\Biblio\bin\Debug\Biblio.exe
+C:\Users\Rubiko\source\repos\Biblio\Biblio\bin\Debug\Biblio.pdb
+C:\Users\Rubiko\source\repos\Biblio\Biblio\obj\Debug\Biblio.csproj.AssemblyReference.cache
+C:\Users\Rubiko\source\repos\Biblio\Biblio\obj\Debug\Biblio.Form1.resources
+C:\Users\Rubiko\source\repos\Biblio\Biblio\obj\Debug\Biblio.Properties.Resources.resources
+C:\Users\Rubiko\source\repos\Biblio\Biblio\obj\Debug\Biblio.csproj.GenerateResource.cache
+C:\Users\Rubiko\source\repos\Biblio\Biblio\obj\Debug\Biblio.csproj.CoreCompileInputs.cache
+C:\Users\Rubiko\source\repos\Biblio\Biblio\obj\Debug\Biblio.exe
+C:\Users\Rubiko\source\repos\Biblio\Biblio\obj\Debug\Biblio.pdb
+C:\Users\Rubiko\source\repos\Biblio\Biblio\obj\Debug\Biblio.Form2.resources
+C:\Users\Rubiko\source\repos\Biblio\Biblio\obj\Debug\Biblio.Form3.resources
+C:\Users\Rubiko\source\repos\Biblio\Biblio\obj\Debug\Biblio.Form4.resources
+C:\Users\Rubiko\source\repos\Biblio\Biblio\obj\Debug\Biblio.Form5.resources

@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Rubiko\\source\\repos\\Biblio\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{10908331-9E3D-43C1-BA0F-00A8475B1841}|Biblio\\Biblio.csproj|C:\\Users\\Rubiko\\source\\repos\\Biblio\\biblio\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{10908331-9E3D-43C1-BA0F-00A8475B1841}|Biblio\\Biblio.csproj|solutionrelative:biblio\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10908331-9E3D-43C1-BA0F-00A8475B1841}|Biblio\\Biblio.csproj|C:\\Users\\Rubiko\\source\\repos\\Biblio\\biblio\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10908331-9E3D-43C1-BA0F-00A8475B1841}|Biblio\\Biblio.csproj|solutionrelative:biblio\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10908331-9E3D-43C1-BA0F-00A8475B1841}|Biblio\\Biblio.csproj|C:\\Users\\Rubiko\\source\\repos\\Biblio\\biblio\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{10908331-9E3D-43C1-BA0F-00A8475B1841}|Biblio\\Biblio.csproj|solutionrelative:biblio\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10908331-9E3D-43C1-BA0F-00A8475B1841}|Biblio\\Biblio.csproj|c:\\users\\rubiko\\source\\repos\\biblio\\biblio\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{10908331-9E3D-43C1-BA0F-00A8475B1841}|Biblio\\Biblio.csproj|solutionrelative:biblio\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10908331-9E3D-43C1-BA0F-00A8475B1841}|Biblio\\Biblio.csproj|C:\\Users\\Rubiko\\source\\repos\\Biblio\\biblio\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{10908331-9E3D-43C1-BA0F-00A8475B1841}|Biblio\\Biblio.csproj|solutionrelative:biblio\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10908331-9E3D-43C1-BA0F-00A8475B1841}|Biblio\\Biblio.csproj|C:\\Users\\Rubiko\\source\\repos\\Biblio\\biblio\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{10908331-9E3D-43C1-BA0F-00A8475B1841}|Biblio\\Biblio.csproj|solutionrelative:biblio\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 150,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form4.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Rubiko\\source\\repos\\Biblio\\Biblio\\Form4.cs",
+              "RelativeDocumentMoniker": "Biblio\\Form4.cs",
+              "ToolTip": "C:\\Users\\Rubiko\\source\\repos\\Biblio\\Biblio\\Form4.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Biblio\\Form4.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-18T08:08:45.961Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form3.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Rubiko\\source\\repos\\Biblio\\Biblio\\Form3.cs",
+              "RelativeDocumentMoniker": "Biblio\\Form3.cs",
+              "ToolTip": "C:\\Users\\Rubiko\\source\\repos\\Biblio\\Biblio\\Form3.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Biblio\\Form3.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-18T08:08:33.241Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form2.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Rubiko\\source\\repos\\Biblio\\Biblio\\Form2.cs",
+              "RelativeDocumentMoniker": "Biblio\\Form2.cs",
+              "ToolTip": "C:\\Users\\Rubiko\\source\\repos\\Biblio\\Biblio\\Form2.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Biblio\\Form2.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-18T08:08:27.124Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Rubiko\\source\\repos\\Biblio\\Biblio\\Form1.cs",
+              "RelativeDocumentMoniker": "Biblio\\Form1.cs",
+              "ToolTip": "C:\\Users\\Rubiko\\source\\repos\\Biblio\\Biblio\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Biblio\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-18T08:08:01.25Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\Rubiko\\source\\repos\\Biblio\\Biblio\\Form2.cs",
+              "RelativeDocumentMoniker": "Biblio\\Form2.cs",
+              "ToolTip": "C:\\Users\\Rubiko\\source\\repos\\Biblio\\Biblio\\Form2.cs",
+              "RelativeToolTip": "Biblio\\Form2.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAUwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-21T08:17:56.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form5.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Rubiko\\source\\repos\\Biblio\\Biblio\\Form5.cs",
+              "RelativeDocumentMoniker": "Biblio\\Form5.cs",
+              "ToolTip": "C:\\Users\\Rubiko\\source\\repos\\Biblio\\Biblio\\Form5.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Biblio\\Form5.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-18T08:08:54.124Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
